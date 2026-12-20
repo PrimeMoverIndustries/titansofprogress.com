@@ -1,0 +1,4 @@
+# Proofs and genesis files are hashed byte-for-byte: never let git rewrite line endings.
+* binary
+# The stamp log only ever grows: when two machines both add lines, keep both.
+log.jsonl -text merge=union
